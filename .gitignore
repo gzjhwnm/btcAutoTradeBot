@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Runtime state
+trading_state.json
+
+# Sensitive config (user fills in their own keys)
+trading_config.json
+
+# Backtest results
+user_data/backtest_results/
+user_data/data/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables
+.env
+.env.local
+
+# Fix scripts (Windows-specific)
+fix_dto.ps1
+
+# Temporary backtest result files
+backtest_*_result.txt
+backtest_*_results.json

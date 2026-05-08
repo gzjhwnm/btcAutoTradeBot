@@ -1,0 +1,12 @@
+# BTC AI Trading System - Dependencies
+# 核心依赖
+ccxt>=4.0.0
+numpy>=1.24.0
+pandas>=2.0.0
+aiohttp>=3.9.0
+
+# 可选: TA-Lib C 库加速指标计算 (需要先安装 ta-lib C 库)
+# talib>=0.4.28;optional
+
+# 可选: freqtrade 集成
+# freqtrade>=2024.1

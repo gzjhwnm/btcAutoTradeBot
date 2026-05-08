@@ -1,0 +1,13 @@
+{
+    "api_key": "你的币安API Key",
+    "api_secret": "你的币安API Secret",
+    "proxy": "http://127.0.0.1:7890",
+    "leverage": 5,
+    "max_position_pct": 0.8,
+    "dry_run": true,
+    "signal_threshold": 7,
+    "max_open_positions": 1,
+    "default_stoploss_pct": 2.0,
+    "default_takeprofit_pct": 5.0,
+    "check_interval_minutes": 30
+}
